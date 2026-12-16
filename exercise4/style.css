@@ -1,0 +1,29 @@
+body {
+  background-color: green;
+  transition: background-color 0.2s ease;
+}
+
+.box-container {
+  display: flex;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.color-box {
+  width: 120px;
+  height: 120px;
+  border: 2px solid #000000;
+  cursor: pointer;
+}
+
+.color-box[data-color="yellow"] {
+  background-color: yellow;
+}
+
+.color-box[data-color="green"] {
+  background-color: green;
+}
+
+.color-box[data-color="gray"] {
+  background-color: gray;
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ứng dụng tính toán đơn giản</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="calculator">
+    <input type="text" id="display" class="display" placeholder="0" aria-label="Màn hình máy tính" />
+
+    <div class="keypad">
+      <div class="row operators">
+        <button type="button" class="btn op" data-value="+">+</button>
+        <button type="button" class="btn op" data-value="-">-</button>
+        <button type="button" class="btn op" data-value="*">&times;</button>
+        <button type="button" class="btn op" data-value="/">&divide;</button>
+      </div>
+
+      <div class="body-grid">
+        <div class="numbers">
+          <button type="button" class="btn num" data-value="7">7</button>
+          <button type="button" class="btn num" data-value="8">8</button>
+          <button type="button" class="btn num" data-value="9">9</button>
+
+          <button type="button" class="btn num" data-value="4">4</button>
+          <button type="button" class="btn num" data-value="5">5</button>
+          <button type="button" class="btn num" data-value="6">6</button>
+
+          <button type="button" class="btn num" data-value="1">1</button>
+          <button type="button" class="btn num" data-value="2">2</button>
+          <button type="button" class="btn num" data-value="3">3</button>
+
+          <button type="button" class="btn num" data-value="0">0</button>
+          <button type="button" class="btn clear" id="clearBtn">C</button>
+          <button type="button" class="btn back" id="backBtn">&larr;</button>
+        </div>
+
+        <button type="button" class="btn equal" id="equalsBtn">=</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
